@@ -1,0 +1,9 @@
+CREATE DATABASE crawler;
+USE crawler;
+
+CREATE TABLE record (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    url VARCHAR(255),
+    title VARCHAR(255),
+    crawled_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
